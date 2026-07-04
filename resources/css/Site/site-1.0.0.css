@@ -1,0 +1,9 @@
+:root {
+    --header-height: 60px;
+    --tw-bg-opacity: 1;
+}
+
+* {
+    outline: none;
+    box-sizing: border-box;
+}
