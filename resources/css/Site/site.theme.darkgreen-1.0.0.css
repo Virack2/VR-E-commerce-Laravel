@@ -1,3 +1,17 @@
+:root {
+    --bg-main: #0f141c;
+}
+
+.bg-light\/5 {
+    background-color: #ffffff0d;
+}
+
 .bg-neutral-400 {
     background-color: rgba(16, 20, 26, var(--tw-bg-opacity));
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .can-hover\:hover\:bg-light\/10:hover {
+        background-color: #ffffff1a;
+    }
 }

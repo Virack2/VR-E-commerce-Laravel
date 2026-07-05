@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="{{ app()->getLocale() }}">
     <head>
         <title>VR E-Commerce</title>
         @vite(['resources/css/app.css', 'resources/js/app.js'])
