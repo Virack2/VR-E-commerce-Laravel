@@ -1,6 +1,11 @@
 :root {
-    --header-height: 60px;
     --tw-bg-opacity: 1;
+    --tw-text-opacity: 1;
+}
+
+@font-face {
+    font-family: 'Khmer OS Battambang';
+    src: url('../../fonts/KhmerOSBattambang-Regular.ttf') format('truetype');
 }
 
 * {
@@ -13,10 +18,44 @@ button {
     cursor: pointer;
 }
 
+body.km {
+    font-family: 'Khmer OS Battambang', sans-serif;
+    font-weight: normal;
+    font-style: normal;
+    font-size: 12px;
+}
+
+body .container {
+    max-width: 1920px;
+    padding: 16px 16px 40px;
+}
+
 .align-center {
     align-items: center;
 }
 
 .flex {
     display: flex;
+}
+
+.header-height {
+    height: 60px;
+}
+
+@media (min-width: 768px) {
+    body .container {
+        padding: 16px 40px 40px;
+    }
+}
+
+@media (min-width: 1024px) {
+    body .container {
+        padding: 24px 40px 60px;
+    }
+}
+
+@media (min-width: 1400px) {
+    body .container {
+        padding: 24px 100px 60px;
+    }
 }
